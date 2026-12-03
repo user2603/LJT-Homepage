@@ -15,7 +15,7 @@ Education
   * Supervisor: Professor Junxian He
 * B.Eng., Shanghai Jiao Tong University, 2020-2024 (graduated June 2024)
 
-Work Experience
+Research Experience
 ======
 * Research Intern, MINIMAX, February 2025 - Present
 * Research Intern, Tencent WXG, June 2024 - September 2024
