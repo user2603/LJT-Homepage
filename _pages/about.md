@@ -41,7 +41,7 @@ The HKUST NLP Group is led by Professor Junxian He, my Ph.D. supervisor, who als
 
 1. [**SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**]({{ site.baseurl }}/publication/synlogic), arXiv, 2025. Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. (Code repository available on GitHub.)
 2. [**On the Perception Bottleneck of VLMs for Chart Understanding**]({{ site.baseurl }}/publication/on-the-perception-bottleneck-of-vlms-for-chart-understanding), arXiv, 2025. Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. (Code repository: Vision4Chart.)
-3. [**On the Universal Truthfulness Hyperplane Inside LLMs**]({{ site.baseurl }}/publication/on-the-universal-truthfulness-hyperplane-inside-llms), EMNLP 2024. Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (Code repository: Universal_Truthfulness_Hyperline.)
+3. [**On the Universal Truthfulness Hyperplane Inside LLMs**]({{ site.baseurl }}/publication/on-the-universal-truthfulness-hyperplane-inside-llms), EMNLP 2024. Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (Code repository: Universal_Truthfulness_Hyperplane.)
 
 ### Co-authored publications
 
