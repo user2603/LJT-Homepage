@@ -1,0 +1,33 @@
+name: Final Jekyll verification
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1.328.0
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+          cache-version: 0
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+      - name: Check homepage sections
+        run: |
+          for term in "Personal Details" "Academic Background" "Research Experience" "Publications" "Skills" "Contact Information" "SynLogic" "Perception Bottleneck" "Universal Truthfulness Hyperplane" "In-Context Sharpness" "C-Eval" "Composing Parameter-Efficient Modules"; do
+            printf '%s: ' "$term"
+            grep -c "$term" _site/index.html || true
+          done
+      - name: Check publications page
+        run: |
+          for term in "SynLogic" "Perception Bottleneck" "Universal Truthfulness Hyperplane" "In-Context Sharpness" "C-Eval" "Composing Parameter-Efficient Modules"; do
+            printf '%s: ' "$term"
+            grep -c "$term" _site/publications/index.html || true
+          done
