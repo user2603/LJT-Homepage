@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-I am **Junteng Liu**, a first-year Ph.D. candidate at the HKUST NLP Group. My research focuses on natural language processing and machine learning.
+I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group. My research focuses on natural language processing and machine learning.
 
 ## Personal Details
 
 - **Name:** Junteng Liu
-- **Position:** First-year Ph.D. candidate at HKUST NLP Group
+- **Position:** First-year PhD candidate at HKUST NLP Group
 - **Research Focus:** Natural Language Processing and Machine Learning
 
 ## Academic Background
